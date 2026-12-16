@@ -1,6 +1,6 @@
 {
   "vcfVersion": "9.1",
-  "retrievedAt": "2026-09-21T11:37:17.412862+00:00",
+  "retrievedAt": "2026-12-16T13:03:43.307250+00:00",
   "source": "https://ports.broadcom.com/",
   "apiBase": "https://ports.esp.spespg1.vmw.saas.broadcom.com/manage/view/v1/",
   "versionId": "6a02e78a1809eae1a581f675",
@@ -31,7 +31,7 @@
           "name": "9.1.1"
         }
       ],
-      "rowCount": 171
+      "rowCount": 211
     },
     {
       "id": "6a02e294eccee231013d6d15",
@@ -43,7 +43,7 @@
           "name": "9.1.0"
         }
       ],
-      "rowCount": 62
+      "rowCount": 59
     },
     {
       "id": "6a02e263eccee231013d6d14",
@@ -91,7 +91,7 @@
           "name": "9.1.0"
         }
       ],
-      "rowCount": 23
+      "rowCount": 25
     },
     {
       "id": "6a0313621809eae1a581f68f",
@@ -123,7 +123,7 @@
           "name": "9.1.1"
         }
       ],
-      "rowCount": 72
+      "rowCount": 70
     },
     {
       "id": "68591cf948aeb10d5142cfc6",
@@ -205,9 +205,13 @@
         {
           "id": "6a87d885b4c83d53e3ed5520",
           "name": "5.1.1"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
         }
       ],
-      "rowCount": 99
+      "rowCount": 100
     },
     {
       "id": "6a05a3864020a053ebfe0771",
@@ -217,9 +221,13 @@
         {
           "id": "6a05a3d69044725e5fb7c252",
           "name": "32.1.1"
+        },
+        {
+          "id": "6acde9130f89d2eff4a10184",
+          "name": "32.1.4"
         }
       ],
-      "rowCount": 32
+      "rowCount": 42
     },
     {
       "id": "6a06b6a41809eae1a581f6ac",
@@ -3208,14 +3216,14 @@
     },
     {
       "id": "6a02fde74aec70d0faf92840",
-      "port": "161",
+      "port": "162",
       "protocol": "UDP",
       "source": "vCenter Server Management IP address",
       "destination": "SNMP Management System",
       "purpose": "SNMP traps",
       "serviceDescription": "SNMP trap output from vCenter to a customer SNMP management system.",
       "classification": "Outbound",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "vCenter",
       "productId": "695f68c48f450aef4863a665",
       "releases": [
@@ -5494,6 +5502,766 @@
       ]
     },
     {
+      "id": "6abcc0560f89d2eff4a10112",
+      "port": "179",
+      "protocol": "TCP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "BGP routing - Antrea/Calico dynamic routing (BGP introduced in VCF 9.1)",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc0570f89d2eff4a10113",
+      "port": "51820",
+      "protocol": "UDP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "WireGuard tunnel - Antrea overlay encryption (introduced VCF 9.1)",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc0570f89d2eff4a10114",
+      "port": "51821",
+      "protocol": "UDP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "WireGuard multi-cluster gateway encryption (introduced VCF 9.1)",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2100f89d2eff4a1015f",
+      "port": "53",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Cluster Network IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "DNS endpoint (TCP) - CoreDNS resolution within VKS Guest Cluster",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2110f89d2eff4a10160",
+      "port": "53",
+      "protocol": "UDP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Cluster Network IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "DNS endpoint (UDP) - CoreDNS resolution within VKS Guest Cluster",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2110f89d2eff4a10161",
+      "port": "323",
+      "protocol": "UDP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "NTP via chronyd - time sync on control plane node",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2120f89d2eff4a10162",
+      "port": "2112",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Cluster Network IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Prometheus metrics - vSphere CSI controller",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2120f89d2eff4a10163",
+      "port": "2113",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Cluster Network IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Prometheus metrics - vSphere Syncer",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2130f89d2eff4a10164",
+      "port": "2379",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "etcd client API - cluster state management",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2130f89d2eff4a10165",
+      "port": "2380",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "etcd peer communication - inter-node replication",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2140f89d2eff4a10166",
+      "port": "2381",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "etcd probe port - health check endpoint",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2140f89d2eff4a10167",
+      "port": "4443",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Cluster Network IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "HTTPS metrics - metrics-server",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2150f89d2eff4a10168",
+      "port": "4789",
+      "protocol": "UDP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "VXLAN tunnel - Antrea overlay pod-to-pod",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2150f89d2eff4a10169",
+      "port": "5000",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Docker Registry API - image registry service",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2160f89d2eff4a1016a",
+      "port": "5001",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Registry internal listener",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2160f89d2eff4a1016b",
+      "port": "5353",
+      "protocol": "UDP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "mDNS - systemd-resolve local DNS discovery",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2170f89d2eff4a1016c",
+      "port": "5443",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "guest-cluster secured endpoint - internal K8s API",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2170f89d2eff4a1016d",
+      "port": "6081",
+      "protocol": "UDP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Geneve tunnel - Antrea overlay pod-to-pod",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2180f89d2eff4a1016e",
+      "port": "6443",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Kubernetes API Server - kube-apiserver probe",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2180f89d2eff4a1016f",
+      "port": "7471",
+      "protocol": "TCP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "STT tunnel - Antrea overlay pod-to-pod",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2190f89d2eff4a10170",
+      "port": "8080",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Cluster Network IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Metrics - secretgen-controller",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2190f89d2eff4a10171",
+      "port": "8181",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Cluster Network IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Readiness probe - CoreDNS",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc21a0f89d2eff4a10172",
+      "port": "9153",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Cluster Network IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Prometheus metrics - CoreDNS",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc21a0f89d2eff4a10173",
+      "port": "9808",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Cluster Network IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Health check - vSphere CSI controller",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc21b0f89d2eff4a10174",
+      "port": "9809",
+      "protocol": "TCP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "CSI Node Driver health check",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc21b0f89d2eff4a10175",
+      "port": "10100",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "kapp-controller API - package management",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc21c0f89d2eff4a10176",
+      "port": "10248",
+      "protocol": "TCP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Kubelet health check - node liveness probe",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc21c0f89d2eff4a10177",
+      "port": "10249",
+      "protocol": "TCP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "kube-proxy metrics endpoint",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc21c0f89d2eff4a10178",
+      "port": "10250",
+      "protocol": "TCP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Kubelet API - pod management (apiserver to kubelet)",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc21d0f89d2eff4a10179",
+      "port": "10256",
+      "protocol": "TCP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "kube-proxy health check - LB health checks",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc21d0f89d2eff4a1017a",
+      "port": "10257",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "kube-controller-manager probe port",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc21e0f89d2eff4a1017b",
+      "port": "10259",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "kube-scheduler probe port",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc21f0f89d2eff4a1017c",
+      "port": "10349",
+      "protocol": "TCP",
+      "source": "Guest Cluster Control Plane Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Antrea Controller API - network policy controller",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc21f0f89d2eff4a1017d",
+      "port": "10350",
+      "protocol": "TCP",
+      "source": "Guest Cluster Node (CP + Worker)",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Antrea Agent API - network agent, all nodes",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc21f0f89d2eff4a1017e",
+      "port": "10351",
+      "protocol": "TCP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Antrea cluster membership (gossip) - used for Egress feature",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2200f89d2eff4a1017f",
+      "port": "443, 1234, 1235",
+      "protocol": "TCP",
+      "source": "Guest Cluster Node",
+      "destination": "NSX Managers / Proxy to NSX Managers",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "NSX API (443) & control plane RPC (1234-1235) - Antrea-NSX adapter",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2200f89d2eff4a10180",
+      "port": "9099",
+      "protocol": "TCP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Calico node health probe (liveness/readiness)",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2210f89d2eff4a10181",
+      "port": "5473",
+      "protocol": "TCP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "Calico Felix agent metrics/status",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2220f89d2eff4a10182",
+      "port": "22",
+      "protocol": "TCP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "SSH - remote node access/administration",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6abcc2220f89d2eff4a10183",
+      "port": "44001",
+      "protocol": "TCP",
+      "source": "Guest Cluster Node",
+      "destination": "Guest Cluster Node IP",
+      "purpose": "VKS Guest Cluster",
+      "serviceDescription": "containerd socket listener - container runtime mgmt",
+      "classification": "N/A",
+      "publishDate": "2026-09-27T00:00:00Z",
+      "product": "vCenter",
+      "productId": "695f68c48f450aef4863a665",
+      "releases": [
+        {
+          "id": "6a02ee2c4aec70d0faf926e4",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
       "id": "6a1656029044725e5fb7c2fa",
       "port": "22",
       "protocol": "TCP",
@@ -5881,63 +6649,6 @@
       "destination": "NSX Manager",
       "purpose": "LCP to CCP (NSX RPC)",
       "serviceDescription": "Local Control Plane (LCP) on host transport nodes to Central Control Plane (CCP) on NSX Manager.",
-      "classification": "Inbound",
-      "publishDate": "2026-05-24T00:00:00Z",
-      "product": "NSX",
-      "productId": "6a02e294eccee231013d6d15",
-      "releases": [
-        {
-          "id": "6a02fed95887ef25317099d0",
-          "name": "9.1.0"
-        }
-      ]
-    },
-    {
-      "id": "6a1656039044725e5fb7c30f",
-      "port": "5671",
-      "protocol": "TCP",
-      "source": "NSX Manager",
-      "destination": "NSX Manager",
-      "purpose": "NSX RPC (AMQP)",
-      "serviceDescription": "AMQP-based NSX RPC messaging between NSX Manager cluster nodes.",
-      "classification": "Inbound",
-      "publishDate": "2026-05-24T00:00:00Z",
-      "product": "NSX",
-      "productId": "6a02e294eccee231013d6d15",
-      "releases": [
-        {
-          "id": "6a02fed95887ef25317099d0",
-          "name": "9.1.0"
-        }
-      ]
-    },
-    {
-      "id": "6a1656039044725e5fb7c310",
-      "port": "5671",
-      "protocol": "TCP",
-      "source": "NSX Edge nodes",
-      "destination": "NSX Manager",
-      "purpose": "NSX RPC (AMQP)",
-      "serviceDescription": "AMQP-based NSX RPC messaging from NSX Edge nodes to NSX Manager.",
-      "classification": "Inbound",
-      "publishDate": "2026-05-24T00:00:00Z",
-      "product": "NSX",
-      "productId": "6a02e294eccee231013d6d15",
-      "releases": [
-        {
-          "id": "6a02fed95887ef25317099d0",
-          "name": "9.1.0"
-        }
-      ]
-    },
-    {
-      "id": "6a1656039044725e5fb7c311",
-      "port": "5671",
-      "protocol": "TCP",
-      "source": "Host Transport Node",
-      "destination": "NSX Manager",
-      "purpose": "NSX RPC (AMQP)",
-      "serviceDescription": "AMQP-based NSX RPC messaging from host transport nodes to NSX Manager.",
       "classification": "Inbound",
       "publishDate": "2026-05-24T00:00:00Z",
       "product": "NSX",
@@ -10586,6 +11297,45 @@
       ]
     },
     {
+      "id": "6acf3ac50f89d2eff4a1018f",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "VCF Operations",
+      "destination": "VCF Automation",
+      "purpose": "real-time catalog cost calculation, capacity-aware workload placement, and closed-loop day-2 resource optimization via REST AP",
+      "serviceDescription": "real-time catalog cost calculation, capacity-aware workload placement, and closed-loop day-2 resource optimization via REST AP",
+      "classification": "N/A",
+      "publishDate": "2026-10-11T00:00:00Z",
+      "product": "VCF Automation",
+      "productId": "68591d1548aeb10d5142cfc7",
+      "releases": [
+        {
+          "id": "68591ea048aeb10d5142cfcd",
+          "name": "9.1.0"
+        }
+      ]
+    },
+    {
+      "id": "6ad9ab824a973bfa11ce1663",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "Tenant Manger",
+      "destination": "NSX Manager",
+      "purpose": "\tManagement Traffic",
+      "serviceDescription": "NSX Policy and Management REST APIs used for NSX registration, certificate trust management, inventory synchronization, and network lifecycle orchestration",
+      "classification": "N/A",
+      "publishDate": "2026-10-19T00:00:00Z",
+      "product": "VCF Automation",
+      "productId": "68591d1548aeb10d5142cfc7",
+      "releases": [
+        {
+          "id": "68591ea048aeb10d5142cfcd",
+          "name": "9.1.0"
+        }
+      ],
+      "classificationSource": "TLS"
+    },
+    {
       "id": "6a03141a5887ef2531709a56",
       "port": "22",
       "protocol": "TCP",
@@ -11244,25 +11994,6 @@
       ]
     },
     {
-      "id": "6a031f4c4aec70d0faf92943",
-      "port": "6514",
-      "protocol": "TCP",
-      "source": "Log Sources",
-      "destination": "VCF Operations for Logs Management IP address",
-      "purpose": "Syslog over TLS",
-      "serviceDescription": "Syslog ingestion over TLS (alternate port).",
-      "classification": "Inbound",
-      "publishDate": "2026-05-09T00:00:00Z",
-      "product": "Log Management",
-      "productId": "6859219a48aeb10d5142cfd0",
-      "releases": [
-        {
-          "id": "6a031ef64aec70d0faf9293b",
-          "name": "9.1.0"
-        }
-      ]
-    },
-    {
       "id": "6a031f4c4aec70d0faf92945",
       "port": "9543",
       "protocol": "TCP",
@@ -11327,25 +12058,6 @@
       "destination": "VCF Operations for Logs CPLF",
       "purpose": "CPLF Syslog over TLS",
       "serviceDescription": "Syslog ingestion to the CPLF over TLS.",
-      "classification": "Inbound",
-      "publishDate": "2026-05-09T00:00:00Z",
-      "product": "Log Management",
-      "productId": "6859219a48aeb10d5142cfd0",
-      "releases": [
-        {
-          "id": "6a031ef64aec70d0faf9293b",
-          "name": "9.1.0"
-        }
-      ]
-    },
-    {
-      "id": "6a031f4d4aec70d0faf92949",
-      "port": "6514",
-      "protocol": "TCP",
-      "source": "Log Sources",
-      "destination": "VCF Operations for Logs CPLF",
-      "purpose": "CPLF Syslog over TLS",
-      "serviceDescription": "Syslog ingestion to the CPLF over TLS (alternate port).",
       "classification": "Inbound",
       "publishDate": "2026-05-09T00:00:00Z",
       "product": "Log Management",
@@ -14216,7 +14928,7 @@
       "purpose": "Telemetry",
       "serviceDescription": "Collect usage data of HCX operations.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14235,7 +14947,7 @@
       "purpose": "HCX Diagnostics",
       "serviceDescription": "CCLI Perftest for Site to Site Connectivity and Performance Diagnostics.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14254,7 +14966,7 @@
       "purpose": "HCX Diagnostics",
       "serviceDescription": "CCLI Perftest for Site to Site Connectivity and Performance Diagnostics.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14273,7 +14985,7 @@
       "purpose": "HCX Diagnostics",
       "serviceDescription": "CCLI Perftest for Site to Site Connectivity and Performance Diagnostics.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14292,7 +15004,7 @@
       "purpose": "SSH",
       "serviceDescription": "Secure shell connection is used to launch the HCX Central CLI.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14311,7 +15023,7 @@
       "purpose": "HCX WAN Transport Suite B Cryptography; IKEv2",
       "serviceDescription": "The IX transport path carries HCX migration and DR traffic.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14330,7 +15042,7 @@
       "purpose": "HCX Service Mesh Deployment. HCX Bulk Migration Control",
       "serviceDescription": "OVF Import / Service Appliance Deployment. HCX Bulk Migration Control Connections.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14349,7 +15061,7 @@
       "purpose": "HCX Diagnostics",
       "serviceDescription": "CCLI Perftest for Site to Site Connectivity and Performance Diagnostics.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14368,7 +15080,7 @@
       "purpose": "HCX Multi-Site Management",
       "serviceDescription": "Site Pairing and ongoing authentication and management of HCX service jobs coordinated across the paired environments.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14387,7 +15099,7 @@
       "purpose": "HCX Integration with vSphere",
       "serviceDescription": "vSphere API, vSphere 6.0+ SSO Lookup Service.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14406,7 +15118,7 @@
       "purpose": "HCX Integration with NSX",
       "serviceDescription": "NSX API. Optional at the Source (if NSX networks will not be extended). Required at the Destination (SDDC).",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14425,7 +15137,7 @@
       "purpose": "Common Infrastructure Management",
       "serviceDescription": "Name Resolution.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14444,7 +15156,7 @@
       "purpose": "Common Infrastructure Management",
       "serviceDescription": "Name Resolution.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14463,7 +15175,7 @@
       "purpose": "Common Infrastructure Management",
       "serviceDescription": "Syslog Originator to Syslog Collector.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14482,7 +15194,7 @@
       "purpose": "Common Infrastructure Management",
       "serviceDescription": "Syslog Originator to Syslog Collector.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14501,7 +15213,7 @@
       "purpose": "OSAM Service Management",
       "serviceDescription": "HCX Service Appliance Configuration and Control.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14520,7 +15232,7 @@
       "purpose": "HCX Bulk Migration",
       "serviceDescription": "HCX Bulk Migration data path.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14539,7 +15251,7 @@
       "purpose": "HCX Diagnostics",
       "serviceDescription": "CCLI Perftest for Site to Site Connectivity and Performance Diagnostics.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14558,7 +15270,7 @@
       "purpose": "HCX Diagnostics",
       "serviceDescription": "CCLI Perftest for Site to Site Connectivity and Performance Diagnostics.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14577,7 +15289,7 @@
       "purpose": "HCX Diagnostics",
       "serviceDescription": "CCLI Perftest for Site to Site Connectivity and Performance Diagnostics.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -14596,7 +15308,7 @@
       "purpose": "HCX Diagnostics",
       "serviceDescription": "CCLI Perftest for Site to Site Connectivity and Performance Diagnostics.",
       "classification": "Both",
-      "publishDate": "2026-05-09T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -15719,7 +16431,7 @@
       "purpose": "Zookeeper",
       "serviceDescription": "Inter-service communication.",
       "classification": "Both",
-      "publishDate": "2026-08-30T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -15738,7 +16450,7 @@
       "purpose": "Kafka",
       "serviceDescription": "Inter-service communication.",
       "classification": "Both",
-      "publishDate": "2026-08-30T00:00:00Z",
+      "publishDate": "2026-11-29T00:00:00Z",
       "product": "VCF Operations HCX",
       "productId": "68591a8148aeb10d5142cfc5",
       "releases": [
@@ -20281,7 +20993,26 @@
       ]
     },
     {
-      "id": "6a05a3439044725e5fb7c22c",
+      "id": "6afeb430d35d16e8fdccbfeb",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "registry.k8s.io",
+      "purpose": "Fetch coreDNS image",
+      "serviceDescription": "Download CoreDNS which is needed for SSP Pod Communication",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeb776d35d16e8fdccbfec",
       "port": "22",
       "protocol": "TCP",
       "source": "SSP Installer",
@@ -20289,7 +21020,7 @@
       "purpose": "SSH",
       "serviceDescription": "ssh from SSP Installer node",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20300,26 +21031,7 @@
       ]
     },
     {
-      "id": "6a05a3449044725e5fb7c22d",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "Management clients",
-      "destination": "SSP Installer",
-      "purpose": "HTTPS",
-      "serviceDescription": "Main entry point for SSP Installer clients (UI etc)",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a05a2d59044725e5fb7c22b",
-          "name": "5.1.2"
-        }
-      ]
-    },
-    {
-      "id": "6a05a3449044725e5fb7c22e",
+      "id": "6afeb776d35d16e8fdccbfed",
       "port": "22",
       "protocol": "TCP",
       "source": "Management clients",
@@ -20327,7 +21039,7 @@
       "purpose": "SSH",
       "serviceDescription": "Management clients ssh access to SSP Installer (if SSH activated)",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20338,45 +21050,7 @@
       ]
     },
     {
-      "id": "6a05a3449044725e5fb7c22f",
-      "port": "53",
-      "protocol": "TCP/UDP",
-      "source": "SSP Installer",
-      "destination": "DNS server",
-      "purpose": "DNS",
-      "serviceDescription": "DNS connection",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a05a2d59044725e5fb7c22b",
-          "name": "5.1.2"
-        }
-      ]
-    },
-    {
-      "id": "6a05a3449044725e5fb7c230",
-      "port": "123",
-      "protocol": "UDP",
-      "source": "SSP Installer",
-      "destination": "NTP Servers",
-      "purpose": "NTP",
-      "serviceDescription": "NTP connection",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a05a2d59044725e5fb7c22b",
-          "name": "5.1.2"
-        }
-      ]
-    },
-    {
-      "id": "6a05a3449044725e5fb7c231",
+      "id": "6afeb776d35d16e8fdccbfee",
       "port": "22",
       "protocol": "TCP",
       "source": "SSP Installer",
@@ -20384,7 +21058,7 @@
       "purpose": "SSH",
       "serviceDescription": "Pre-check VM deployment",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20395,7 +21069,7 @@
       ]
     },
     {
-      "id": "6a05a3449044725e5fb7c232",
+      "id": "6afeb776d35d16e8fdccbfef",
       "port": "6443",
       "protocol": "TCP",
       "source": "SSP Installer",
@@ -20403,7 +21077,7 @@
       "purpose": "kube-apiserver",
       "serviceDescription": "License Hub controller",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20414,7 +21088,7 @@
       ]
     },
     {
-      "id": "6a05a3449044725e5fb7c233",
+      "id": "6afeb776d35d16e8fdccbff0",
       "port": "6443",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20422,7 +21096,7 @@
       "purpose": "kube-apiserver",
       "serviceDescription": "License Hub controller",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20433,7 +21107,7 @@
       ]
     },
     {
-      "id": "6a05a3449044725e5fb7c234",
+      "id": "6afeb776d35d16e8fdccbff1",
       "port": "22",
       "protocol": "TCP",
       "source": "Management clients",
@@ -20441,7 +21115,7 @@
       "purpose": "SSH",
       "serviceDescription": "Management clients ssh access to License Hub Nodes (if direct SSH is required)",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20452,7 +21126,7 @@
       ]
     },
     {
-      "id": "6a05a3449044725e5fb7c235",
+      "id": "6afeb776d35d16e8fdccbff2",
       "port": "443",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20460,7 +21134,7 @@
       "purpose": "HTTPS",
       "serviceDescription": "Download images from SSP Installer registry",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20471,7 +21145,7 @@
       ]
     },
     {
-      "id": "6a05a3459044725e5fb7c236",
+      "id": "6afeb776d35d16e8fdccbff3",
       "port": "53",
       "protocol": "TCP/UDP",
       "source": "License Hub Node IP Pool",
@@ -20479,7 +21153,7 @@
       "purpose": "DNS",
       "serviceDescription": "DNS connection",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20490,7 +21164,7 @@
       ]
     },
     {
-      "id": "6a05a3459044725e5fb7c237",
+      "id": "6afeb776d35d16e8fdccbff4",
       "port": "123",
       "protocol": "UDP",
       "source": "License Hub Node IP Pool",
@@ -20498,7 +21172,7 @@
       "purpose": "NTP",
       "serviceDescription": "NTP connection",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20509,7 +21183,7 @@
       ]
     },
     {
-      "id": "6a05a3459044725e5fb7c238",
+      "id": "6afeb776d35d16e8fdccbff5",
       "port": "443",
       "protocol": "TCP",
       "source": "Management clients",
@@ -20517,7 +21191,7 @@
       "purpose": "HTTPS",
       "serviceDescription": "License Hub inbound ingress",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20528,26 +21202,7 @@
       ]
     },
     {
-      "id": "6a05a3459044725e5fb7c239",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SSP Installer",
-      "destination": "vCenter",
-      "purpose": "HTTPS",
-      "serviceDescription": "SSP Installer to vCenter",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a05a2d59044725e5fb7c22b",
-          "name": "5.1.2"
-        }
-      ]
-    },
-    {
-      "id": "6a05a3459044725e5fb7c23a",
+      "id": "6afeb776d35d16e8fdccbff6",
       "port": "443",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20555,7 +21210,7 @@
       "purpose": "HTTPS",
       "serviceDescription": "CSI controller to vCenter",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20566,7 +21221,7 @@
       ]
     },
     {
-      "id": "6a05a3459044725e5fb7c23b",
+      "id": "6afeb776d35d16e8fdccbff7",
       "port": "514",
       "protocol": "UDP",
       "source": "License Hub Node IP Pool",
@@ -20574,7 +21229,7 @@
       "purpose": "Syslog",
       "serviceDescription": "Syslog output (if configured)",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20585,7 +21240,7 @@
       ]
     },
     {
-      "id": "6a05a3459044725e5fb7c23c",
+      "id": "6afeb776d35d16e8fdccbff8",
       "port": "443",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20593,7 +21248,7 @@
       "purpose": "HTTPS",
       "serviceDescription": "License Hub outbound vCenter",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20604,7 +21259,7 @@
       ]
     },
     {
-      "id": "6a05a3459044725e5fb7c23d",
+      "id": "6afeb776d35d16e8fdccbff9",
       "port": "443",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20612,7 +21267,7 @@
       "purpose": "HTTPS",
       "serviceDescription": "License Hub outbound NSX Manager",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20623,7 +21278,7 @@
       ]
     },
     {
-      "id": "6a05a3459044725e5fb7c23e",
+      "id": "6afeb776d35d16e8fdccbffa",
       "port": "389 / 636 / 3268 / 3269",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20631,7 +21286,7 @@
       "purpose": "LDAP / LDAPS",
       "serviceDescription": "License Hub outbound",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20642,7 +21297,7 @@
       ]
     },
     {
-      "id": "6a05a3459044725e5fb7c23f",
+      "id": "6afeb776d35d16e8fdccbffb",
       "port": "2379",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20650,7 +21305,7 @@
       "purpose": "kube-apiserver -> etcd",
       "serviceDescription": "License Hub controller",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20661,7 +21316,7 @@
       ]
     },
     {
-      "id": "6a05a3469044725e5fb7c240",
+      "id": "6afeb777d35d16e8fdccbffc",
       "port": "2380",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20669,7 +21324,7 @@
       "purpose": "etcd cluster",
       "serviceDescription": "License Hub controller",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20680,7 +21335,7 @@
       ]
     },
     {
-      "id": "6a05a3469044725e5fb7c241",
+      "id": "6afeb777d35d16e8fdccbffd",
       "port": "10250",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20688,7 +21343,7 @@
       "purpose": "API Server -> kubelet",
       "serviceDescription": "License Hub controller",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20699,7 +21354,7 @@
       ]
     },
     {
-      "id": "6a05a3469044725e5fb7c242",
+      "id": "6afeb777d35d16e8fdccbffe",
       "port": "10256-10257",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20707,7 +21362,7 @@
       "purpose": "kube-controller-manager health check",
       "serviceDescription": "License Hub controller",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20718,7 +21373,7 @@
       ]
     },
     {
-      "id": "6a05a3469044725e5fb7c243",
+      "id": "6afeb777d35d16e8fdccbfff",
       "port": "10259",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20726,7 +21381,7 @@
       "purpose": "kube-proxy health check",
       "serviceDescription": "License Hub controller",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20737,7 +21392,7 @@
       ]
     },
     {
-      "id": "6a05a3469044725e5fb7c244",
+      "id": "6afeb777d35d16e8fdccc000",
       "port": "8091",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20745,7 +21400,7 @@
       "purpose": "Antrea Health check",
       "serviceDescription": "License Hub Antrea controller",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20756,7 +21411,7 @@
       ]
     },
     {
-      "id": "6a05a3469044725e5fb7c245",
+      "id": "6afeb777d35d16e8fdccc001",
       "port": "10349-10351",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20764,7 +21419,7 @@
       "purpose": "Antrea API server & metrics",
       "serviceDescription": "License Hub Antrea controller",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20775,7 +21430,7 @@
       ]
     },
     {
-      "id": "6a05a3469044725e5fb7c246",
+      "id": "6afeb777d35d16e8fdccc002",
       "port": "6081",
       "protocol": "UDP",
       "source": "License Hub Node IP Pool",
@@ -20783,7 +21438,7 @@
       "purpose": "Geneve tunnel",
       "serviceDescription": "Antrea tunnel (geneve)",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20794,7 +21449,7 @@
       ]
     },
     {
-      "id": "6a05a3469044725e5fb7c247",
+      "id": "6afeb777d35d16e8fdccc003",
       "port": "2112",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20802,7 +21457,7 @@
       "purpose": "Kube-vip health check",
       "serviceDescription": "License Hub controller kube-vip",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20813,7 +21468,7 @@
       ]
     },
     {
-      "id": "6a05a3469044725e5fb7c248",
+      "id": "6afeb777d35d16e8fdccc004",
       "port": "7946",
       "protocol": "TCP/UDP",
       "source": "License Hub Node IP Pool",
@@ -20821,7 +21476,7 @@
       "purpose": "Metallb speaker quorum",
       "serviceDescription": "License Hub metallb",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20832,7 +21487,7 @@
       ]
     },
     {
-      "id": "6a05a3479044725e5fb7c249",
+      "id": "6afeb777d35d16e8fdccc005",
       "port": "9808",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20840,7 +21495,7 @@
       "purpose": "CSI Health",
       "serviceDescription": "vmware csi",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20851,7 +21506,7 @@
       ]
     },
     {
-      "id": "6a05a3479044725e5fb7c24a",
+      "id": "6afeb777d35d16e8fdccc006",
       "port": "443",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20859,7 +21514,7 @@
       "purpose": "Required for authentication in case of connected mode deployments.",
       "serviceDescription": "License Hub to Broadcom IDP authentication",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20870,7 +21525,7 @@
       ]
     },
     {
-      "id": "6a05a3479044725e5fb7c24b",
+      "id": "6afeb777d35d16e8fdccc007",
       "port": "443",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20878,7 +21533,7 @@
       "purpose": "Required for License Hub to download secure license files from Avi Cloud console for connected mode deployments.",
       "serviceDescription": "License downloads",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20889,7 +21544,7 @@
       ]
     },
     {
-      "id": "6a05a3479044725e5fb7c24c",
+      "id": "6afeb777d35d16e8fdccc008",
       "port": "443",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20897,7 +21552,7 @@
       "purpose": "Required for License Hub to upload usage to Avi Cloud Console in connected mode deployments.",
       "serviceDescription": "License usage upload",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20908,7 +21563,7 @@
       ]
     },
     {
-      "id": "6a05a3479044725e5fb7c24d",
+      "id": "6afeb777d35d16e8fdccc009",
       "port": "443",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20916,7 +21571,7 @@
       "purpose": "Required for reporting usage and getting entitlement in connected mode deployments",
       "serviceDescription": "License Hub communication to receive licenses",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20927,7 +21582,7 @@
       ]
     },
     {
-      "id": "6a05a3479044725e5fb7c24e",
+      "id": "6afeb777d35d16e8fdccc00a",
       "port": "3260 (iSCSI) 2049 (NFS)",
       "protocol": "TCP",
       "source": "License Hub Node IP Pool",
@@ -20935,7 +21590,7 @@
       "purpose": "Shared Storage",
       "serviceDescription": "Worker node to vsphere datastore",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20946,7 +21601,7 @@
       ]
     },
     {
-      "id": "6a05a3479044725e5fb7c24f",
+      "id": "6afeb777d35d16e8fdccc00b",
       "port": "9092",
       "protocol": "TCP",
       "source": "NSX Manager",
@@ -20954,7 +21609,7 @@
       "purpose": "config sync",
       "serviceDescription": "License Hub inbound kafka",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20965,15 +21620,15 @@
       ]
     },
     {
-      "id": "6a05a3479044725e5fb7c250",
+      "id": "6afeb777d35d16e8fdccc00c",
       "port": "443",
       "protocol": "TCP",
       "source": "NSX Manager",
-      "destination": "License Hub Service IP Pool 1st IP address",
+      "destination": "License Hub Service IP Pool first IP",
       "purpose": "Metrics",
       "serviceDescription": "License Hub inbound Ingress",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -20984,15 +21639,15 @@
       ]
     },
     {
-      "id": "6a05a3479044725e5fb7c251",
+      "id": "6afeb777d35d16e8fdccc00d",
       "port": "443",
       "protocol": "TCP",
       "source": "NSX Manager",
-      "destination": "License Hub Service IP Pool 1st IP address",
+      "destination": "License Hub Service IP Pool first IP",
       "purpose": "Licensing Client Service",
       "serviceDescription": "License Hub inbound Ingress",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
@@ -21003,1393 +21658,99 @@
       ]
     },
     {
-      "id": "6a87d8ed28e5d2932fc84b99",
-      "port": "443\t",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "registry.k8s.io",
-      "purpose": "Fetch core DNS image",
-      "serviceDescription": "Download CoreDNS which is needed for SSP Pod Communication",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b1bc90690c64533913",
-      "port": "22",
-      "protocol": "TCP",
-      "source": "SSP Installer",
-      "destination": "SSP Node IP Pool",
-      "purpose": "SSH",
-      "serviceDescription": "ssh from SSP Installer node",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b1bc90690c64533914",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "Mgmt clients",
-      "destination": "SSP Installer",
-      "purpose": "HTTPS",
-      "serviceDescription": "Main entry point for SSP Installer clients (UI etc)",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b2bc90690c64533915",
-      "port": "22",
-      "protocol": "TCP",
-      "source": "Mgmt clients",
-      "destination": "SSP Installer",
-      "purpose": "SSH",
-      "serviceDescription": "Mgmt clients ssh access to SSP Installer (if SSH activated)",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b2bc90690c64533916",
-      "port": "53",
-      "protocol": "TCP/UDP",
-      "source": "SSP Installer",
-      "destination": "DNS server",
-      "purpose": "DNS",
-      "serviceDescription": "DNS connection",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b2bc90690c64533917",
-      "port": "123",
-      "protocol": "UDP",
-      "source": "SSP Installer",
-      "destination": "NTP Servers",
-      "purpose": "NTP",
-      "serviceDescription": "NTP connection",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b2bc90690c64533918",
-      "port": "22",
-      "protocol": "TCP",
-      "source": "SSP Installer",
-      "destination": "SSP Node IP Pool",
-      "purpose": "SSH",
-      "serviceDescription": "Pre-check VM deployment",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b2bc90690c64533919",
-      "port": "6443",
-      "protocol": "TCP",
-      "source": "SSP Installer",
-      "destination": "SSP Node IP Pool",
-      "purpose": "kube-apiserver",
-      "serviceDescription": "SSP controller",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b2bc90690c6453391a",
-      "port": "6443",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "SSP Node IP Pool",
-      "purpose": "kube-apiserver",
-      "serviceDescription": "SSP controller",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b2bc90690c6453391b",
-      "port": "22",
-      "protocol": "TCP",
-      "source": "SSP Installer",
-      "destination": "SFTP backup server",
-      "purpose": "SFTP",
-      "serviceDescription": "Backup & Restore (if configured) Support Bundle (if configured)",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b2bc90690c6453391c",
-      "port": "22",
-      "protocol": "TCP",
-      "source": "Mgmt clients",
-      "destination": "SSP Node IP Pool",
-      "purpose": "SSH",
-      "serviceDescription": "Mgmt clients ssh access to SSP Nodes (if direct SSH is required)",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b2bc90690c6453391d",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "SSP Installer",
-      "purpose": "HTTPS",
-      "serviceDescription": "Download images from SSP Installer registry",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b2bc90690c6453391e",
-      "port": "53",
-      "protocol": "TCP/UDP",
-      "source": "SSP Node IP Pool",
-      "destination": "DNS server",
-      "purpose": "DNS",
-      "serviceDescription": "DNS connection",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b2bc90690c6453391f",
-      "port": "123",
-      "protocol": "UDP",
-      "source": "SSP Node IP Pool",
-      "destination": "NTP Servers",
-      "purpose": "NTP",
-      "serviceDescription": "NTP connection",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b2bc90690c64533920",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "Mgmt clients",
-      "destination": "Service IP Pool",
-      "purpose": "HTTPS",
-      "serviceDescription": "SSP inbound ingress",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b2bc90690c64533921",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SSP Installer",
-      "destination": "VC",
-      "purpose": "HTTPS",
-      "serviceDescription": "SSP Installer to VC",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b2bc90690c64533922",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "VC",
-      "purpose": "HTTPS",
-      "serviceDescription": "CSI controller to vc",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c64533923",
-      "port": "514",
-      "protocol": "UDP",
-      "source": "SSP Node IP Pool",
-      "destination": "Syslog server",
-      "purpose": "Syslog",
-      "serviceDescription": "Syslog output (if configured)",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c64533924",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "vCenter Server",
-      "purpose": "HTTPS",
-      "serviceDescription": "SSP outbound vc/nsx mgr",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c64533925",
-      "port": "22",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "SFTP backup server",
-      "purpose": "SFTP",
-      "serviceDescription": "Backup & Restore (if configured) Support Bundle (if configured)",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c64533926",
-      "port": "389 / 636 / 3268 / 3269",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "LDAP (server)",
-      "purpose": "LDAP / LDAPS",
-      "serviceDescription": "SSP outbound",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c64533927",
-      "port": "2379",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "SSP Node IP Pool",
-      "purpose": "kube-apiserver -> etcd",
-      "serviceDescription": "SSP controller",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c64533928",
-      "port": "2380",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "SSP Node IP Pool",
-      "purpose": "etcd cluster",
-      "serviceDescription": "SSP controller",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c64533929",
-      "port": "10250",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "SSP Node IP Pool",
-      "purpose": "API Server -> kubelet",
-      "serviceDescription": "SSP controller",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c6453392a",
-      "port": "10256-10257",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "SSP Node IP Pool",
-      "purpose": "kube-controller-manager health check",
-      "serviceDescription": "SSP controller",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c6453392b",
-      "port": "10259",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "SSP Node IP Pool",
-      "purpose": "kube-proxy health check",
-      "serviceDescription": "SSP controller",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c6453392c",
-      "port": "8091",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "SSP Node IP Pool",
-      "purpose": "Antrea Health check",
-      "serviceDescription": "SSP Antrea controller",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c6453392d",
-      "port": "10349-10351",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "SSP Node IP Pool",
-      "purpose": "Antrea API server & metrics",
-      "serviceDescription": "SSP Antrea controller",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c6453392e",
-      "port": "6081",
-      "protocol": "UDP",
-      "source": "SSP Node IP Pool",
-      "destination": "SSP Node IP Pool",
-      "purpose": "Geneve tunnel",
-      "serviceDescription": "Antrea tunnel (geneve)",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c6453392f",
-      "port": "2112",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "SSP Node IP Pool",
-      "purpose": "Kube-vip health check",
-      "serviceDescription": "SSP controller kube-vip",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c64533930",
-      "port": "7946",
-      "protocol": "TCP/UDP",
-      "source": "SSP Node IP Pool",
-      "destination": "SSP Node IP Pool",
-      "purpose": "Metallb speaker quorum",
-      "serviceDescription": "SSP metallb",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c64533931",
-      "port": "9808",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "SSP Node IP Pool",
-      "purpose": "CSI Health",
-      "serviceDescription": "vmware csi",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c64533932",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "SIEM server",
-      "purpose": "Required for NDR when configured to send events to SIEM",
-      "serviceDescription": "SIEM events (if configured)",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b3bc90690c64533933",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "*.prod.nsxti.vmware.com",
-      "purpose": "Required for NDR if not running in airgap mode",
-      "serviceDescription": "VTIS",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b4bc90690c64533934",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "nsx.lastline.com",
-      "purpose": "Required for NDR if not running in airgap mode",
-      "serviceDescription": "vDefend Advanced Threat Prevention Cloud",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b4bc90690c64533935",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "nsx.west.us.lastline.com nsx.nl.emea.lastline.com",
-      "purpose": "Required for NDR and MPS if not running in airgap mode",
-      "serviceDescription": "vDefend Advanced Threat Prevention Cloud",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b4bc90690c64533936",
-      "port": "3260 (iSCSI) 2049 (NFS)",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "ESXi server hosting the shared storage",
-      "purpose": "Shared Storage",
-      "serviceDescription": "Worker node to vsphere datastore",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b4bc90690c64533937",
-      "port": "9092",
-      "protocol": "TCP",
-      "source": "ESXi hosts (NSX TNs)",
-      "destination": "SSP Service IP Pool",
-      "purpose": "Flow / IDPS data from TN",
-      "serviceDescription": "SSP inbound kafka",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b4bc90690c64533938",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "ESXi hosts & Edge Nodes (NSX TNs)",
-      "destination": "SSP Service IP Pool 1st IP",
-      "purpose": "Metrics",
-      "serviceDescription": "SSP inbound Ingress",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b4bc90690c64533939",
-      "port": "9092",
-      "protocol": "TCP",
-      "source": "NSX Mgr",
-      "destination": "SSP Service IP Pool",
-      "purpose": "config sync",
-      "serviceDescription": "SSP inbound kafka",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b4bc90690c6453393a",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "NSX Mgr",
-      "destination": "SSP Service IP Pool 1st IP address",
-      "purpose": "Metrics",
-      "serviceDescription": "SSP inbound Ingress",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b4bc90690c6453393b",
-      "port": "9092",
-      "protocol": "TCP",
-      "source": "SVM",
-      "destination": "SSP Service IP Pool",
-      "purpose": "Kafka for MPS events",
-      "serviceDescription": "SSP inbound kafka",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b4bc90690c6453393c",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SVM",
-      "destination": "SSP Service IP Pool",
-      "purpose": "Metrics",
-      "serviceDescription": "SSP inbound ingress",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b4bc90690c6453393d",
-      "port": "53",
-      "protocol": "TCP/UDP",
-      "source": "SVM",
-      "destination": "DNS server",
-      "purpose": "DNS",
-      "serviceDescription": "DNS connection",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8ea5b4bc90690c6453393e",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "NSX Manager",
-      "purpose": "HTTPS",
-      "serviceDescription": "SSP outbound NSX connection",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d87128e5d2932fc84b97",
-          "name": "5.1"
-        },
-        {
-          "id": "6a87dac1b4c83d53e3ed5521",
-          "name": "5.0"
-        },
-        {
-          "id": "6a87d885b4c83d53e3ed5520",
-          "name": "5.1.1"
-        }
-      ]
-    },
-    {
-      "id": "6a8eeb6b0e97f0c02840f15e",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "Mgmt clients",
-      "destination": "Service IP Pool first IP",
-      "purpose": "HTTPS",
-      "serviceDescription": "SSP inbound ingress",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d89e28e5d2932fc84b98",
-          "name": "5.2"
-        }
-      ]
-    },
-    {
-      "id": "6a8eeb6b0e97f0c02840f15f",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "*.prod.nsxti.vmware.com",
-      "purpose": "Required for AI Assistant, NDR and MPS if not running in airgap mode",
-      "serviceDescription": "VTIS",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d89e28e5d2932fc84b98",
-          "name": "5.2"
-        }
-      ]
-    },
-    {
-      "id": "6a8eeb6b0e97f0c02840f160",
+      "id": "6afeb85e2a88a808879d1a49",
       "port": "443",
       "protocol": "TCP",
       "source": "SSP Node IP Pool",
       "destination": "*.aiplatform.googleapis.com",
       "purpose": "Required for AI Assistant",
-      "serviceDescription": "AI Assistant for vDefend",
+      "serviceDescription": "AI Assistant",
       "classification": "N/A",
-      "publishDate": "2026-09-13T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
         {
           "id": "6a87d89e28e5d2932fc84b98",
           "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
         }
       ]
     },
     {
-      "id": "6a8eeb6c0e97f0c02840f161",
+      "id": "6afeb85e2a88a808879d1a4a",
       "port": "443",
       "protocol": "TCP",
       "source": "SSP Node IP Pool",
       "destination": "apiplatform.*.rep.googleapis.com",
       "purpose": "Required for AI Assistant",
+      "serviceDescription": "AI Assistant",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeb85e2a88a808879d1a4b",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "vdefend-ai-assistant.broadcom.com",
+      "purpose": "Required for AI Assistant for vDefend",
       "serviceDescription": "AI Assistant for vDefend",
       "classification": "N/A",
-      "publishDate": "2026-09-13T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
         {
           "id": "6a87d89e28e5d2932fc84b98",
           "name": "5.2"
-        }
-      ]
-    },
-    {
-      "id": "6a8eeb6c0e97f0c02840f162",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "*.services.ai.azure.com",
-      "purpose": "Required for AI Assistant for threat defense",
-      "serviceDescription": "AI Assistant for threat defense",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
+        },
         {
-          "id": "6a87d89e28e5d2932fc84b98",
-          "name": "5.2"
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
         }
       ]
     },
     {
-      "id": "6a8eeb6c0e97f0c02840f163",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "vdefend-ai-assistant.bradcom.com",
-      "purpose": "Required for AI Assistant",
-      "serviceDescription": "AI Assistant for vDefend",
-      "classification": "N/A",
-      "publishDate": "2026-09-13T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d89e28e5d2932fc84b98",
-          "name": "5.2"
-        }
-      ]
-    },
-    {
-      "id": "6a8eeb6c0e97f0c02840f164",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "nsx.lastline.com",
-      "purpose": "Required for NDR and MPS if not running in airgap mode",
-      "serviceDescription": "NSX ATP Cloud Services",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d89e28e5d2932fc84b98",
-          "name": "5.2"
-        }
-      ]
-    },
-    {
-      "id": "6a8eeb6c0e97f0c02840f165",
-      "port": "443",
-      "protocol": "TCP",
-      "source": "SSP Node IP Pool",
-      "destination": "nsx.west.us.lastline.com nsx.nl.emea.lastline.com",
-      "purpose": "Required for NDR and MPS if not running in airgap mode",
-      "serviceDescription": "NSX ATP Cloud Services (regional endpoint as appropriate based on selected region)",
-      "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
-      "product": "VMware vDefend",
-      "productId": "6a05a29e4020a053ebfe0770",
-      "releases": [
-        {
-          "id": "6a87d89e28e5d2932fc84b98",
-          "name": "5.2"
-        }
-      ]
-    },
-    {
-      "id": "6a8eeb6c0e97f0c02840f166",
+      "id": "6afeb85e2a88a808879d1a4c",
       "port": "1194",
       "protocol": "UDP",
       "source": "SSP Node IP Pool",
       "destination": "udp.anonvpn.broadcom.com",
-      "purpose": "openvpn connection to ATP Cloud  for sandbox traffic",
+      "purpose": "openvpn connection to ATP Cloud for sandbox traffic",
       "serviceDescription": "SSP inbound and outbound to vDefend ATP Cloud services",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
         {
           "id": "6a87d89e28e5d2932fc84b98",
           "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
         }
       ]
     },
     {
-      "id": "6a8eeb6c0e97f0c02840f167",
+      "id": "6afeb85e2a88a808879d1a4d",
       "port": "1194",
       "protocol": "TCP",
       "source": "SSP Node IP Pool",
@@ -22397,37 +21758,45 @@
       "purpose": "openvpn connection to ATP Cloud for sandbox traffic",
       "serviceDescription": "SSP inbound and outbound to vDefend ATP Cloud services",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
         {
           "id": "6a87d89e28e5d2932fc84b98",
           "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
         }
       ]
     },
     {
-      "id": "6a8eeb6c0e97f0c02840f168",
+      "id": "6afeb85e2a88a808879d1a4e",
       "port": "443",
-      "protocol": "HTTPS",
+      "protocol": "TCP",
       "source": "SSP Node IP Pool",
       "destination": "management.lastline.com",
       "purpose": "openvpn connection via HTTPS tunnel to ATP Cloud for sandbox traffic",
       "serviceDescription": "vDefend ATP Cloud services",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
         {
           "id": "6a87d89e28e5d2932fc84b98",
           "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
         }
       ]
     },
     {
-      "id": "6a8eeb6c0e97f0c02840f169",
+      "id": "6afeb85e2a88a808879d1a4f",
       "port": "443",
       "protocol": "TCP",
       "source": "SSP Node IP Pool",
@@ -22435,18 +21804,22 @@
       "purpose": "HTTPS",
       "serviceDescription": "MPS services to Sandbox vCenter",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
         {
           "id": "6a87d89e28e5d2932fc84b98",
           "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
         }
       ]
     },
     {
-      "id": "6a8eeb6c0e97f0c02840f16a",
+      "id": "6afeb85e2a88a808879d1a50",
       "port": "443",
       "protocol": "TCP",
       "source": "SSP Node IP Pool",
@@ -22454,18 +21827,22 @@
       "purpose": "HTTPS",
       "serviceDescription": "MPS services to Sandbox ESX hosts",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
         {
           "id": "6a87d89e28e5d2932fc84b98",
           "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
         }
       ]
     },
     {
-      "id": "6a8eeb6c0e97f0c02840f16b",
+      "id": "6afeb85e2a88a808879d1a51",
       "port": "1194",
       "protocol": "UDP",
       "source": "MPS VPN Gateway VM",
@@ -22473,51 +21850,1921 @@
       "purpose": "Sandbox traffic over VPN tunnel",
       "serviceDescription": "OpenVPN Tunnel",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
         {
           "id": "6a87d89e28e5d2932fc84b98",
           "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
         }
       ]
     },
     {
-      "id": "6a8eeb6c0e97f0c02840f16c",
+      "id": "6afeb85e2a88a808879d1a52",
       "port": "53",
       "protocol": "TCP/UDP",
       "source": "MPS VPN Gateway VM",
-      "destination": "NTP servers",
+      "destination": "DNS server",
       "purpose": "DNS",
       "serviceDescription": "DNS connection",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
         {
           "id": "6a87d89e28e5d2932fc84b98",
           "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
         }
       ]
     },
     {
-      "id": "6a8eeb6c0e97f0c02840f16d",
+      "id": "6afeb85e2a88a808879d1a53",
       "port": "123",
       "protocol": "UDP",
       "source": "MPS VPN Gateway VM",
-      "destination": "NTP servers",
+      "destination": "NTP Servers",
       "purpose": "NTP",
       "serviceDescription": "NTP connection",
       "classification": "N/A",
-      "publishDate": "2026-08-23T00:00:00Z",
+      "publishDate": "2026-11-16T00:00:00Z",
       "product": "VMware vDefend",
       "productId": "6a05a29e4020a053ebfe0770",
       "releases": [
         {
           "id": "6a87d89e28e5d2932fc84b98",
           "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeb85e2a88a808879d1a54",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "*.services.ai.azure.com",
+      "purpose": "Required for AI Assistant for threat defense",
+      "serviceDescription": "AI Assistant for vDefend for threat defense",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeb9982a88a808879d1a55",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "Management clients",
+      "destination": "SSP Installer",
+      "purpose": "HTTPS",
+      "serviceDescription": "Main entry point for SSP Installer clients (UI etc)",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a05a2d59044725e5fb7c22b",
+          "name": "5.1.2"
+        },
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeb9982a88a808879d1a56",
+      "port": "53",
+      "protocol": "TCP/UDP",
+      "source": "SSP Installer",
+      "destination": "DNS server",
+      "purpose": "DNS",
+      "serviceDescription": "DNS connection",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a05a2d59044725e5fb7c22b",
+          "name": "5.1.2"
+        },
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeb9982a88a808879d1a57",
+      "port": "123",
+      "protocol": "UDP",
+      "source": "SSP Installer",
+      "destination": "NTP Servers",
+      "purpose": "NTP",
+      "serviceDescription": "NTP connection",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a05a2d59044725e5fb7c22b",
+          "name": "5.1.2"
+        },
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeb9982a88a808879d1a58",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "SSP Installer",
+      "destination": "vCenter",
+      "purpose": "HTTPS",
+      "serviceDescription": "SSP Installer to vCenter",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a05a2d59044725e5fb7c22b",
+          "name": "5.1.2"
+        },
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba102a88a808879d1a59",
+      "port": "22",
+      "protocol": "TCP",
+      "source": "Management clients",
+      "destination": "SSP Installer",
+      "purpose": "SSH",
+      "serviceDescription": "Mgmt clients ssh access to SSP Installer (if SSH activated)",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba102a88a808879d1a5a",
+      "port": "22",
+      "protocol": "TCP",
+      "source": "SSP Installer",
+      "destination": "SSP Node IP Pool",
+      "purpose": "SSH",
+      "serviceDescription": "Pre-check VM deployment",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba102a88a808879d1a5b",
+      "port": "6443",
+      "protocol": "TCP",
+      "source": "SSP Installer",
+      "destination": "SSP Node IP Pool",
+      "purpose": "kube-apiserver",
+      "serviceDescription": "SSP controller",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba102a88a808879d1a5c",
+      "port": "6443",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "SSP Node IP Pool",
+      "purpose": "kube-apiserver",
+      "serviceDescription": "SSP controller",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a5d",
+      "port": "22",
+      "protocol": "TCP",
+      "source": "SSP Installer",
+      "destination": "SFTP backup server",
+      "purpose": "SFTP",
+      "serviceDescription": "Backup & Restore (if configured) Support Bundle (if configured)",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a5e",
+      "port": "22",
+      "protocol": "TCP",
+      "source": "Management clients",
+      "destination": "SSP Node IP Pool",
+      "purpose": "SSH",
+      "serviceDescription": "Mgmt clients ssh access to SSP Nodes (if direct SSH is required)",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a5f",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "SSP Installer",
+      "purpose": "HTTPS",
+      "serviceDescription": "Download images from SSP Installer registry",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a60",
+      "port": "53",
+      "protocol": "TCP/UDP",
+      "source": "SSP Node IP Pool",
+      "destination": "DNS server",
+      "purpose": "DNS",
+      "serviceDescription": "DNS connection",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a61",
+      "port": "123",
+      "protocol": "UDP",
+      "source": "SSP Node IP Pool",
+      "destination": "NTP Servers",
+      "purpose": "NTP",
+      "serviceDescription": "NTP connection",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a62",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "Management clients",
+      "destination": "Service IP Pool first IP",
+      "purpose": "HTTPS",
+      "serviceDescription": "SSP inbound ingress",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a63",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "vCenter",
+      "purpose": "HTTPS",
+      "serviceDescription": "CSI controller to vCenter",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a64",
+      "port": "514",
+      "protocol": "UDP",
+      "source": "SSP Node IP Pool",
+      "destination": "Syslog server",
+      "purpose": "Syslog",
+      "serviceDescription": "Syslog output (if configured)",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a65",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "vCenter",
+      "purpose": "HTTPS",
+      "serviceDescription": "SSP outbound vCenter",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a66",
+      "port": "22",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "SFTP backup server",
+      "purpose": "SFTP",
+      "serviceDescription": "Backup & Restore (if configured) Support Bundle (if configured)",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a67",
+      "port": "389 / 636 / 3268 / 3269",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "LDAP (server)",
+      "purpose": "LDAP / LDAPS",
+      "serviceDescription": "SSP outbound",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a68",
+      "port": "2379",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "SSP Node IP Pool",
+      "purpose": "kube-apiserver -> etcd",
+      "serviceDescription": "SSP controller",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a69",
+      "port": "2380",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "SSP Node IP Pool",
+      "purpose": "etcd cluster",
+      "serviceDescription": "SSP controller",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a6a",
+      "port": "10250",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "SSP Node IP Pool",
+      "purpose": "API Server -> kubelet",
+      "serviceDescription": "SSP controller",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a6b",
+      "port": "10256-10257",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "SSP Node IP Pool",
+      "purpose": "kube-controller-manager health check",
+      "serviceDescription": "SSP controller",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a6c",
+      "port": "10259",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "SSP Node IP Pool",
+      "purpose": "kube-proxy health check",
+      "serviceDescription": "SSP controller",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a6d",
+      "port": "8091",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "SSP Node IP Pool",
+      "purpose": "Antrea Health check",
+      "serviceDescription": "SSP Antrea controller",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a6e",
+      "port": "10349-10351",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "SSP Node IP Pool",
+      "purpose": "Antrea API server & metrics",
+      "serviceDescription": "SSP Antrea controller",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a6f",
+      "port": "6081",
+      "protocol": "UDP",
+      "source": "SSP Node IP Pool",
+      "destination": "SSP Node IP Pool",
+      "purpose": "Geneve tunnel",
+      "serviceDescription": "Antrea tunnel (geneve)",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a70",
+      "port": "2112",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "SSP Node IP Pool",
+      "purpose": "Kube-vip health check",
+      "serviceDescription": "SSP controller kube-vip",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a71",
+      "port": "7946",
+      "protocol": "TCP/UDP",
+      "source": "SSP Node IP Pool",
+      "destination": "SSP Node IP Pool",
+      "purpose": "Metallb speaker quorum",
+      "serviceDescription": "SSP metallb",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a72",
+      "port": "9808",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "SSP Node IP Pool",
+      "purpose": "CSI Health",
+      "serviceDescription": "vmware csi",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a73",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "SIEM server",
+      "purpose": "Required for NDR when configured to send events to SIEM",
+      "serviceDescription": "SIEM events (if configured)",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a74",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "*.prod.nsxti.vmware.com",
+      "purpose": "Required for AI Assistant, NDR and MPS if not running in airgap mode",
+      "serviceDescription": "VTIS",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a75",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "nsx.lastline.com",
+      "purpose": "Required for NDR if not running in airgap mode",
+      "serviceDescription": "vDefend Advanced Threat Prevention Cloud",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a76",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "nsx.west.us.lastline.com nsx.nl.emea.lastline.com",
+      "purpose": "Required for NDR and MPS if not running in airgap mode",
+      "serviceDescription": "vDefend Advanced Threat Prevention Cloud (regional endpoint as appropriate based on selected region)",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a77",
+      "port": "3260 (iSCSI) 2049 (NFS)",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "ESXi server hosting the shared storage",
+      "purpose": "Shared Storage",
+      "serviceDescription": "Worker node to vsphere datastore",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a78",
+      "port": "9092",
+      "protocol": "TCP",
+      "source": "ESXi hosts (NSX TNs)",
+      "destination": "SSP Service IP Pool",
+      "purpose": "Flow / IDPS data from TN",
+      "serviceDescription": "SSP inbound kafka",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a79",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "ESXi hosts & Edge Nodes (NSX TNs)",
+      "destination": "SSP Service IP Pool first IP",
+      "purpose": "Metrics",
+      "serviceDescription": "SSP inbound Ingress",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a7a",
+      "port": "9092",
+      "protocol": "TCP",
+      "source": "NSX Manager",
+      "destination": "SSP Service IP Pool",
+      "purpose": "config sync",
+      "serviceDescription": "SSP inbound kafka",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a7b",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "NSX Manager",
+      "destination": "SSP Service IP Pool first IP",
+      "purpose": "Metrics",
+      "serviceDescription": "SSP inbound Ingress",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a7c",
+      "port": "9092",
+      "protocol": "TCP",
+      "source": "SVM",
+      "destination": "SSP Service IP Pool",
+      "purpose": "Kafka for MPS events",
+      "serviceDescription": "SSP inbound kafka",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a7d",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "SVM",
+      "destination": "SSP Service IP Pool",
+      "purpose": "Metrics",
+      "serviceDescription": "SSP inbound ingress",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a7e",
+      "port": "53",
+      "protocol": "TCP/UDP",
+      "source": "SVM",
+      "destination": "DNS server",
+      "purpose": "DNS",
+      "serviceDescription": "DNS connection",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afeba112a88a808879d1a7f",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "SSP Node IP Pool",
+      "destination": "NSX Manager",
+      "purpose": "HTTPS",
+      "serviceDescription": "SSP outbound NSX Manager",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afebab2d35d16e8fdccc00e",
+      "port": "22",
+      "protocol": "TCP",
+      "source": "SSP Installer",
+      "destination": "SSP Node IP Pool",
+      "purpose": "SSH",
+      "serviceDescription": "ssh from SSP Installer node",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6a87dac1b4c83d53e3ed5521",
+          "name": "5.0"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afebade2a88a808879d1a80",
+      "port": "9092",
+      "protocol": "TCP",
+      "source": "NDR Sensor",
+      "destination": "SSP Service IP Pool",
+      "purpose": "Kafka for submitting NDR, MPS events, and Flow data",
+      "serviceDescription": "SSP inbound kafka",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afebade2a88a808879d1a81",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "NDR Sensor",
+      "destination": "SSP Service IP Pool",
+      "purpose": "Registration, Configuration, Status updates, Control channel, File submission for MPS",
+      "serviceDescription": "SSP inbound ingress",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afebade2a88a808879d1a82",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "NDR Sensor",
+      "destination": "SSP Service IP Pool",
+      "purpose": "Metrics",
+      "serviceDescription": "SSP inbound ingress",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afebade2a88a808879d1a83",
+      "port": "53",
+      "protocol": "TCP/UDP",
+      "source": "NDR Sensor",
+      "destination": "DNS server",
+      "purpose": "DNS",
+      "serviceDescription": "DNS connection",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afebade2a88a808879d1a84",
+      "port": "123",
+      "protocol": "UDP",
+      "source": "NDR Sensor",
+      "destination": "NTP Servers",
+      "purpose": "NTP",
+      "serviceDescription": "NTP connection",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afebade2a88a808879d1a85",
+      "port": "22",
+      "protocol": "TCP",
+      "source": "Management clients",
+      "destination": "NDR Sensor Mgmt IP",
+      "purpose": "SSH for accessing NDR Sensor CLI",
+      "serviceDescription": "Mgmt clients SSH access to NDR Sensor",
+      "classification": "N/A",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afebade2a88a808879d1a86",
+      "port": "5555",
+      "protocol": "TCP",
+      "source": "Baremetal Servers",
+      "destination": "SSP Service IP Pool",
+      "purpose": "Fetching DFW policy configuration and sending policy realization results",
+      "serviceDescription": "Baremetal servers connect to Baremetal Controller",
+      "classification": "Internal",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afebade2a88a808879d1a87",
+      "port": "1234",
+      "protocol": "TCP",
+      "source": "SSP Service IP Pool",
+      "destination": "NSX Unified Appliance",
+      "purpose": "Send baremetal server inventory details, monitoring status, and monitor for NSX membership events",
+      "serviceDescription": "Communicate with Management Plane of NSX",
+      "classification": "Internal",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
+        }
+      ]
+    },
+    {
+      "id": "6afebade2a88a808879d1a88",
+      "port": "1235",
+      "protocol": "TCP",
+      "source": "SSP Service IP Pool",
+      "destination": "NSX Unified Appliance",
+      "purpose": "Receive latest policy configuration and send policy realization results",
+      "serviceDescription": "Communicate with Cluster Control Plane of NSX",
+      "classification": "Internal",
+      "publishDate": "2026-11-16T00:00:00Z",
+      "product": "VMware vDefend",
+      "productId": "6a05a29e4020a053ebfe0770",
+      "releases": [
+        {
+          "id": "6a87d87128e5d2932fc84b97",
+          "name": "5.1"
+        },
+        {
+          "id": "6a87d885b4c83d53e3ed5520",
+          "name": "5.1.1"
+        },
+        {
+          "id": "6a87d89e28e5d2932fc84b98",
+          "name": "5.2"
+        },
+        {
+          "id": "6afe9c932eff0a9c15173868",
+          "name": "5.2.1"
         }
       ]
     },
@@ -23126,6 +24373,196 @@
         {
           "id": "6a05a3d69044725e5fb7c252",
           "name": "32.1.1"
+        }
+      ]
+    },
+    {
+      "id": "6acdf7e40f89d2eff4a10185",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "Avi Controller",
+      "destination": "Avi Operations",
+      "purpose": "portal REST traffic plus AI Assistant WebSocket relay",
+      "serviceDescription": "Avi controller integration with Avi operations",
+      "classification": "Outbound",
+      "publishDate": "2026-10-10T00:00:00Z",
+      "product": "Avi Load Balancer",
+      "productId": "6a05a3864020a053ebfe0771",
+      "releases": [
+        {
+          "id": "6acde9130f89d2eff4a10184",
+          "name": "32.1.4"
+        }
+      ]
+    },
+    {
+      "id": "6acdf7e40f89d2eff4a10186",
+      "port": "53",
+      "protocol": "TCP/UDP",
+      "source": "Avi Operations",
+      "destination": "DNS Servers",
+      "purpose": "DNS",
+      "serviceDescription": "DNS resolution by Avi Operations",
+      "classification": "Outbound",
+      "publishDate": "2026-10-10T00:00:00Z",
+      "product": "Avi Load Balancer",
+      "productId": "6a05a3864020a053ebfe0771",
+      "releases": [
+        {
+          "id": "6acde9130f89d2eff4a10184",
+          "name": "32.1.4"
+        }
+      ]
+    },
+    {
+      "id": "6acdf7e40f89d2eff4a10187",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "Avi Operations",
+      "destination": "*.prod.nsxti.vmware.com",
+      "purpose": "Required for AI Assistant(bundle download)",
+      "serviceDescription": "vDefend Threat Intelligence Service ",
+      "classification": "Outbound",
+      "publishDate": "2026-10-10T00:00:00Z",
+      "product": "Avi Load Balancer",
+      "productId": "6a05a3864020a053ebfe0771",
+      "releases": [
+        {
+          "id": "6acde9130f89d2eff4a10184",
+          "name": "32.1.4"
+        }
+      ]
+    },
+    {
+      "id": "6acdf7e40f89d2eff4a10188",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "Avi Operations",
+      "destination": "*.aiplatform.googleapis.com",
+      "purpose": "Required for AI Assistant",
+      "serviceDescription": "AI Assistant",
+      "classification": "Outbound",
+      "publishDate": "2026-10-10T00:00:00Z",
+      "product": "Avi Load Balancer",
+      "productId": "6a05a3864020a053ebfe0771",
+      "releases": [
+        {
+          "id": "6acde9130f89d2eff4a10184",
+          "name": "32.1.4"
+        }
+      ]
+    },
+    {
+      "id": "6acdf7e50f89d2eff4a10189",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "Avi Operations",
+      "destination": "apiplatform.*.rep.googleapis.com",
+      "purpose": "Required for AI Assistant",
+      "serviceDescription": "AI Assistant",
+      "classification": "Outbound",
+      "publishDate": "2026-10-10T00:00:00Z",
+      "product": "Avi Load Balancer",
+      "productId": "6a05a3864020a053ebfe0771",
+      "releases": [
+        {
+          "id": "6acde9130f89d2eff4a10184",
+          "name": "32.1.4"
+        }
+      ]
+    },
+    {
+      "id": "6acdf7e50f89d2eff4a1018a",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "Avi Operations",
+      "destination": "*.services.ai.azure.com",
+      "purpose": "Required for AI Assistant for threat defense",
+      "serviceDescription": "AI Assistant",
+      "classification": "Outbound",
+      "publishDate": "2026-10-10T00:00:00Z",
+      "product": "Avi Load Balancer",
+      "productId": "6a05a3864020a053ebfe0771",
+      "releases": [
+        {
+          "id": "6acde9130f89d2eff4a10184",
+          "name": "32.1.4"
+        }
+      ]
+    },
+    {
+      "id": "6acdf7e50f89d2eff4a1018b",
+      "port": "443",
+      "protocol": "TCP",
+      "source": "Avi Operations",
+      "destination": "vdefend-intelligent-assist.broadcom.com",
+      "purpose": "Required for AI Assistant",
+      "serviceDescription": "AI Assistant",
+      "classification": "Outbound",
+      "publishDate": "2026-10-10T00:00:00Z",
+      "product": "Avi Load Balancer",
+      "productId": "6a05a3864020a053ebfe0771",
+      "releases": [
+        {
+          "id": "6acde9130f89d2eff4a10184",
+          "name": "32.1.4"
+        }
+      ]
+    },
+    {
+      "id": "6acdf7e50f89d2eff4a1018c",
+      "port": "123",
+      "protocol": "UDP",
+      "source": "Avi Operations",
+      "destination": "NTP Server",
+      "purpose": "NTP",
+      "serviceDescription": "Time synchronization for Avi Operations",
+      "classification": "Outbound",
+      "publishDate": "2026-10-10T00:00:00Z",
+      "product": "Avi Load Balancer",
+      "productId": "6a05a3864020a053ebfe0771",
+      "releases": [
+        {
+          "id": "6acde9130f89d2eff4a10184",
+          "name": "32.1.4"
+        }
+      ]
+    },
+    {
+      "id": "6acdf7e50f89d2eff4a1018d",
+      "port": "514",
+      "protocol": "UDP",
+      "source": "Avi Operations",
+      "destination": "Syslog Servers",
+      "purpose": "Syslog",
+      "serviceDescription": "Syslog forwarding from Avi Operations.",
+      "classification": "Outbound",
+      "publishDate": "2026-10-10T00:00:00Z",
+      "product": "Avi Load Balancer",
+      "productId": "6a05a3864020a053ebfe0771",
+      "releases": [
+        {
+          "id": "6acde9130f89d2eff4a10184",
+          "name": "32.1.4"
+        }
+      ]
+    },
+    {
+      "id": "6acdf7e50f89d2eff4a1018e",
+      "port": "443",
+      "protocol": "HTTPS",
+      "source": "Browser for Avi Controller",
+      "destination": "lumos.broadcom.com",
+      "purpose": "in-product feedback",
+      "serviceDescription": "In-Product Feedback module",
+      "classification": "Outbound",
+      "publishDate": "2026-10-10T00:00:00Z",
+      "product": "Avi Load Balancer",
+      "productId": "6a05a3864020a053ebfe0771",
+      "releases": [
+        {
+          "id": "6acde9130f89d2eff4a10184",
+          "name": "32.1.4"
         }
       ]
     },
